@@ -1,0 +1,142 @@
+<svg width="100%" viewBox="0 0 800 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fauzan Ayub (@ZannBaeRyou) — Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="winterSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="48%" stop-color="#bae6fd"/>
+      <stop offset="76%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <radialGradient id="sunriseGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#fef3c7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fujiBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="snowHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect width="800" height="260" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes snowSlow {
+      0% { transform: translate(0px, -16px); opacity: 0; }
+      12% { opacity: 0.92; }
+      88% { opacity: 0.92; }
+      100% { transform: translate(-20px, 265px); opacity: 0; }
+    }
+    @keyframes snowDrift {
+      0% { transform: translate(0px, -16px); opacity: 0; }
+      15% { opacity: 0.78; }
+      85% { opacity: 0.78; }
+      100% { transform: translate(18px, 265px); opacity: 0; }
+    }
+    @keyframes cloudFloat {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-22px); }
+    }
+    @keyframes sunPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 0.9; }
+    }
+    .snow-a { animation: snowSlow 8s linear infinite; }
+    .snow-b { animation: snowDrift 10s linear infinite 2.5s; }
+    .snow-c { animation: snowSlow 7.2s linear infinite 4.5s; }
+    .clouds { animation: cloudFloat 16s ease-in-out infinite; }
+    .sun-halo { animation: sunPulse 6s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Sunrise Winter Sky -->
+    <rect width="800" height="212" fill="url(#winterSky)"/>
+
+    <!-- Warm Morning Sun behind Mt. Fuji -->
+    <circle class="sun-halo" cx="485" cy="148" r="62" fill="url(#sunriseGlow)"/>
+    <circle cx="485" cy="148" r="28" fill="#fffbeb" opacity="0.95"/>
+
+    <!-- Soft Drifting Clouds -->
+    <g class="clouds" opacity="0.88">
+      <path d="M385 62 Q404 46 430 54 Q448 42 470 54 Q488 54 492 66 L380 66 Z" fill="#fffbeb"/>
+      <path d="M625 74 Q640 60 662 68 Q678 58 696 70 L622 76 Z" fill="#fff7ed"/>
+    </g>
+
+    <!-- Distant Soft Ridge -->
+    <path d="M265 204 Q355 170 440 204 Z" fill="#cbd5e1" opacity="0.5"/>
+
+    <!-- Smooth Mt. Fuji -->
+    <path d="M372 204 C442 174 496 118 528 82 L572 82 C604 118 658 174 745 204 Z" fill="url(#fujiBody)"/>
+    <!-- Fuji Snow Cap -->
+    <path d="M528 82 L572 82 C586 98 600 113 616 126 C602 121 590 129 579 119 C568 132 556 117 545 128 C534 118 522 127 510 119 C500 125 490 120 484 126 C500 113 514 98 528 82 Z" fill="#fffaf0"/>
+    <path d="M552 82 L572 82 C586 98 600 113 616 126 C602 121 590 129 579 119 C571 128 562 122 556 123 Z" fill="#e2e8f0" opacity="0.5"/>
+
+    <!-- Snowy Pine Trees (Right Silhouette) -->
+    <g>
+      <polygon points="738,208 760,140 782,208" fill="#1e3a2f"/>
+      <polygon points="747,166 760,140 773,166 767,162 760,168 753,162" fill="#ffffff"/>
+      <polygon points="712,212 732,156 752,212" fill="#14532d"/>
+      <polygon points="721,178 732,156 743,178 738,174 732,179 726,174" fill="#f8fafc"/>
+    </g>
+
+    <!-- Snowy Foreground Slope -->
+    <path d="M0 198 Q255 182 505 204 Q655 215 800 190 L800 260 L0 260 Z" fill="url(#snowHill)"/>
+    <path d="M0 198 Q255 182 505 204 Q655 215 800 190" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+
+    <!-- Crimson Red Torii Gate on Snowy Hill -->
+    <g>
+      <!-- Pillars -->
+      <rect x="608" y="128" width="9.5" height="90" rx="2" fill="#dc2626"/>
+      <rect x="671" y="128" width="9.5" height="90" rx="2" fill="#dc2626"/>
+      <!-- Stone/Dark Pillar Bases -->
+      <rect x="606.5" y="208" width="12.5" height="10" rx="1.5" fill="#450a0a"/>
+      <rect x="669.5" y="208" width="12.5" height="10" rx="1.5" fill="#450a0a"/>
+      <!-- Lower Nuki Beam -->
+      <rect x="594" y="145" width="100" height="7" rx="1.5" fill="#b91c1c"/>
+      <!-- Center Gakuzuka Plaque -->
+      <rect x="640" y="129" width="8.5" height="17" rx="1.5" fill="#991b1b"/>
+      <rect x="642.2" y="132" width="4" height="11" rx="0.5" fill="#fef3c7" opacity="0.85"/>
+      <!-- Curved Top Kasagi Beam -->
+      <path d="M580 120 Q644.25 130 708.5 120 L706 129 Q644.25 136 582.5 129 Z" fill="#dc2626"/>
+      <path d="M578.5 117 Q644.25 127 710 117 L708.5 121 Q644.25 130 580 121 Z" fill="#7f1d1d"/>
+      <!-- Snow Resting on Torii Gate -->
+      <path d="M580 117 Q644.25 127 708.5 117 Q702 111 683 114 Q644.25 123 605.5 114 Q586.5 111 580 117 Z" fill="#ffffff"/>
+      <rect x="595" y="143" width="15" height="2.5" rx="1.2" fill="#ffffff"/>
+      <rect x="678" y="143" width="15" height="2.5" rx="1.2" fill="#ffffff"/>
+    </g>
+
+    <!-- Gentle Falling Snowflakes -->
+    <g class="snow-a" fill="#ffffff">
+      <circle cx="130" cy="14" r="2.4"/>
+      <circle cx="345" cy="24" r="2.8"/>
+      <circle cx="555" cy="10" r="2.2"/>
+      <circle cx="725" cy="20" r="2.6"/>
+    </g>
+    <g class="snow-b" fill="#fffbeb">
+      <circle cx="245" cy="8" r="2.0"/>
+      <circle cx="465" cy="18" r="2.5"/>
+      <circle cx="645" cy="12" r="2.1"/>
+      <circle cx="775" cy="28" r="1.9"/>
+    </g>
+    <g class="snow-c" fill="#ffffff">
+      <circle cx="75" cy="30" r="1.8"/>
+      <circle cx="405" cy="32" r="2.2"/>
+      <circle cx="595" cy="34" r="2.0"/>
+    </g>
+
+    <!-- High-Contrast Typography -->
+    <rect x="36" y="40" width="136" height="26" rx="13" fill="#0f172a" fill-opacity="0.88"/>
+    <text x="51" y="57.5" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">@ZANNBAERYOU</text>
+
+    <text x="36" y="114" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1">Fauzan Ayub</text>
+    <text x="36" y="145" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600">Full-Stack Web Developer · UI/UX &amp; System Builder</text>
+    <text x="36" y="170" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Informatics Engineering · Universitas Pamulang</text>
+  </g>
+
+  <!-- Subtle Outer Border -->
+  <rect x="0.5" y="0.5" width="799" height="259" rx="13.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+</svg>

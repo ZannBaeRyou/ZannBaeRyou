@@ -1,0 +1,308 @@
+<svg width="100%" viewBox="0 0 800 920" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fauzan Ayub – Overview, Projects and Skills">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect width="800" height="920" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#outerClip)">
+
+    <!-- ───────────────────────── BACKGROUND ───────────────────────── -->
+    <rect width="800" height="920" fill="#0d1117"/>
+    <!-- Subtle warm accent top border -->
+    <rect width="800" height="3" fill="url(#topBorder)"/>
+    <defs>
+      <linearGradient id="topBorder" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#dc2626"/>
+        <stop offset="40%" stop-color="#f59e0b"/>
+        <stop offset="75%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+
+    <!-- ───────────────────────── CONTACT STRIP ───────────────────────── -->
+    <!-- Email pill -->
+    <rect x="24" y="22" width="265" height="30" rx="8" fill="#1a0505"/>
+    <rect x="24" y="22" width="265" height="30" rx="8" fill="none" stroke="#dc2626" stroke-opacity="0.5"/>
+    <circle cx="47" cy="37" r="6" fill="#dc2626"/>
+    <text x="61" y="41.5" fill="#fca5a5" font-size="11.5" class="mono" font-weight="600">fauzanayub9b@gmail.com</text>
+
+    <!-- GitHub pill -->
+    <rect x="305" y="22" width="175" height="30" rx="8" fill="#0f1a0a"/>
+    <rect x="305" y="22" width="175" height="30" rx="8" fill="none" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <circle cx="328" cy="37" r="6" fill="#f59e0b"/>
+    <text x="342" y="41.5" fill="#fde68a" font-size="11.5" class="mono" font-weight="600">@ZannBaeRyou</text>
+
+    <!-- Tagline -->
+    <text x="500" y="41" fill="#64748b" font-size="11.5" font-style="italic">Crafting calm, reliable web experiences.</text>
+
+    <!-- ───────────────────── SECTION 1 — OVERVIEW ─────────────────── -->
+    <!-- Section header line -->
+    <line x1="24" y1="74" x2="776" y2="74" stroke="#21262d" stroke-width="1"/>
+    <!-- Accent dot -->
+    <circle cx="30" cy="74" r="4" fill="#f59e0b"/>
+    <text x="42" y="79" fill="#f0f6fc" font-size="15" font-weight="700">Overview &amp; Engineering Focus</text>
+
+    <!-- About Me box -->
+    <rect x="24" y="96" width="454" height="122" rx="8" fill="#161b22"/>
+    <rect x="24" y="96" width="454" height="122" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="24" y="96" width="4" height="122" rx="2" fill="#f59e0b"/>
+    <text x="40" y="117" fill="#fde68a" font-size="12.5" font-weight="700">About Me</text>
+    <text x="40" y="137" fill="#c9d1d9" font-size="12">I'm an Informatics Engineering student at</text>
+    <text x="40" y="153" fill="#f0f6fc" font-size="12" font-weight="700">Universitas Pamulang</text>
+    <text x="174" y="153" fill="#c9d1d9" font-size="12"> who enjoys turning real-world</text>
+    <text x="40" y="169" fill="#c9d1d9" font-size="12">business workflows into clean, dependable web applications —</text>
+    <text x="40" y="185" fill="#c9d1d9" font-size="12">bridging thoughtful UI/UX with structured APIs &amp; cloud databases.</text>
+    <text x="40" y="207" fill="#64748b" font-size="11" font-style="italic">📍 Tangerang Selatan, Indonesia · Open to Collaborate</text>
+
+    <!-- Core Focus box -->
+    <rect x="494" y="96" width="282" height="122" rx="8" fill="#161b22"/>
+    <rect x="494" y="96" width="282" height="122" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="494" y="96" width="4" height="122" rx="2" fill="#38bdf8"/>
+    <text x="510" y="117" fill="#7dd3fc" font-size="12.5" font-weight="700">Core Focus</text>
+    <!-- Bullet items -->
+    <rect x="514" y="128" width="5" height="5" rx="1" fill="#f59e0b"/>
+    <text x="526" y="136" fill="#c9d1d9" font-size="12">Full-Stack Next.js &amp; React Apps</text>
+    <rect x="514" y="148" width="5" height="5" rx="1" fill="#dc2626"/>
+    <text x="526" y="156" fill="#c9d1d9" font-size="12">POS, CRM &amp; Payment Gateways</text>
+    <rect x="514" y="168" width="5" height="5" rx="1" fill="#38bdf8"/>
+    <text x="526" y="176" fill="#c9d1d9" font-size="12">Interactive Geo-Maps &amp; UI Systems</text>
+    <rect x="514" y="188" width="5" height="5" rx="1" fill="#a78bfa"/>
+    <text x="526" y="196" fill="#c9d1d9" font-size="12">DB Architecture &amp; API Security</text>
+
+    <!-- ───────────────────── SECTION 2 — PROJECTS ─────────────────── -->
+    <line x1="24" y1="244" x2="776" y2="244" stroke="#21262d" stroke-width="1"/>
+    <circle cx="30" cy="244" r="4" fill="#dc2626"/>
+    <text x="42" y="249" fill="#f0f6fc" font-size="15" font-weight="700">Selected Projects</text>
+
+    <!-- Project Card 1: SahabatToko CRM -->
+    <rect x="24" y="262" width="378" height="148" rx="8" fill="#161b22"/>
+    <rect x="24" y="262" width="378" height="148" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="24" y="262" width="378" height="4" rx="2" fill="#f59e0b"/>
+    <!-- Repo icon placeholder + title -->
+    <rect x="40" y="280" width="8" height="8" rx="1" fill="#f59e0b" opacity="0.7"/>
+    <text x="56" y="289" fill="#fde68a" font-size="13" font-weight="700">SahabatToko CRM</text>
+    <text x="40" y="307" fill="#8b949e" font-size="11.5">Full-stack retail CRM &amp; POS for UMKM featuring</text>
+    <text x="40" y="322" fill="#8b949e" font-size="11.5">HMAC-SHA256 dynamic QRIS, WhatsApp campaigns</text>
+    <text x="40" y="337" fill="#8b949e" font-size="11.5">and RFM customer segmentation analytics.</text>
+    <!-- Tags -->
+    <rect x="40" y="350" width="52" height="18" rx="9" fill="#1a1206"/>
+    <rect x="40" y="350" width="52" height="18" rx="9" fill="none" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="66" y="362.5" fill="#fde68a" font-size="10" font-weight="600" text-anchor="middle">React 18</text>
+    <rect x="100" y="350" width="64" height="18" rx="9" fill="#091811"/>
+    <rect x="100" y="350" width="64" height="18" rx="9" fill="none" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="132" y="362.5" fill="#6ee7b7" font-size="10" font-weight="600" text-anchor="middle">Express.js</text>
+    <rect x="172" y="350" width="58" height="18" rx="9" fill="#051a12"/>
+    <rect x="172" y="350" width="58" height="18" rx="9" fill="none" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="201" y="362.5" fill="#6ee7b7" font-size="10" font-weight="600" text-anchor="middle">Supabase</text>
+    <rect x="238" y="350" width="58" height="18" rx="9" fill="#06101e"/>
+    <rect x="238" y="350" width="58" height="18" rx="9" fill="none" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="267" y="362.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">Tailwind</text>
+    <!-- Live badge -->
+    <rect x="310" y="350" width="68" height="18" rx="9" fill="#0f1912"/>
+    <rect x="310" y="350" width="68" height="18" rx="9" fill="none" stroke="#22c55e" stroke-opacity="0.5"/>
+    <circle cx="323" cy="359" r="3" fill="#22c55e"/>
+    <text x="344" y="362.5" fill="#86efac" font-size="10" font-weight="600" text-anchor="middle">Live Demo</text>
+    <!-- Bottom separator -->
+    <line x1="40" y1="380" x2="386" y2="380" stroke="#21262d" stroke-width="1"/>
+    <text x="40" y="398" fill="#475569" font-size="10.5" class="mono">github.com/ZannBaeRyou/CRM-Toko-Berkah-Mart</text>
+
+    <!-- Project Card 2: P.O.SAKU -->
+    <rect x="420" y="262" width="356" height="148" rx="8" fill="#161b22"/>
+    <rect x="420" y="262" width="356" height="148" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="420" y="262" width="356" height="4" rx="2" fill="#38bdf8"/>
+    <rect x="436" y="280" width="8" height="8" rx="1" fill="#38bdf8" opacity="0.7"/>
+    <text x="452" y="289" fill="#7dd3fc" font-size="13" font-weight="700">P.O.SAKU</text>
+    <text x="436" y="307" fill="#8b949e" font-size="11.5">Tablet-first F&amp;B Smart POS with live table</text>
+    <text x="436" y="322" fill="#8b949e" font-size="11.5">occupancy mapping, open-bill orders, and</text>
+    <text x="436" y="337" fill="#8b949e" font-size="11.5">58mm/80mm thermal receipt printing.</text>
+    <!-- Tags -->
+    <rect x="436" y="350" width="68" height="18" rx="9" fill="#07090f"/>
+    <rect x="436" y="350" width="68" height="18" rx="9" fill="none" stroke="#6366f1" stroke-opacity="0.5"/>
+    <text x="470" y="362.5" fill="#a5b4fc" font-size="10" font-weight="600" text-anchor="middle">Next.js 14</text>
+    <rect x="512" y="350" width="70" height="18" rx="9" fill="#07090f"/>
+    <rect x="512" y="350" width="70" height="18" rx="9" fill="none" stroke="#3178c6" stroke-opacity="0.5"/>
+    <text x="547" y="362.5" fill="#93c5fd" font-size="10" font-weight="600" text-anchor="middle">TypeScript</text>
+    <rect x="590" y="350" width="52" height="18" rx="9" fill="#07090f"/>
+    <rect x="590" y="350" width="52" height="18" rx="9" fill="none" stroke="#6366f1" stroke-opacity="0.4"/>
+    <text x="616" y="362.5" fill="#c4b5fd" font-size="10" font-weight="600" text-anchor="middle">Prisma</text>
+    <line x1="436" y1="380" x2="760" y2="380" stroke="#21262d" stroke-width="1"/>
+    <text x="436" y="398" fill="#475569" font-size="10.5" class="mono">github.com/ZannBaeRyou/-P.O.SAKU</text>
+
+    <!-- Project Card 3: RailMap Indonesia -->
+    <rect x="24" y="428" width="378" height="148" rx="8" fill="#161b22"/>
+    <rect x="24" y="428" width="378" height="148" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="24" y="428" width="378" height="4" rx="2" fill="#a78bfa"/>
+    <rect x="40" y="446" width="8" height="8" rx="1" fill="#a78bfa" opacity="0.7"/>
+    <text x="56" y="455" fill="#c4b5fd" font-size="13" font-weight="700">RailMap Indonesia</text>
+    <text x="40" y="473" fill="#8b949e" font-size="11.5">Interactive Indonesian railway network and</text>
+    <text x="40" y="488" fill="#8b949e" font-size="11.5">station explorer engineered for smooth spatial</text>
+    <text x="40" y="503" fill="#8b949e" font-size="11.5">navigation and responsive map rendering.</text>
+    <!-- Tags -->
+    <rect x="40" y="516" width="68" height="18" rx="9" fill="#07090f"/>
+    <rect x="40" y="516" width="68" height="18" rx="9" fill="none" stroke="#6366f1" stroke-opacity="0.4"/>
+    <text x="74" y="528.5" fill="#a5b4fc" font-size="10" font-weight="600" text-anchor="middle">Next.js 16</text>
+    <rect x="116" y="516" width="56" height="18" rx="9" fill="#07090f"/>
+    <rect x="116" y="516" width="56" height="18" rx="9" fill="none" stroke="#6366f1" stroke-opacity="0.4"/>
+    <text x="144" y="528.5" fill="#a5b4fc" font-size="10" font-weight="600" text-anchor="middle">React 19</text>
+    <rect x="180" y="516" width="52" height="18" rx="9" fill="#051a06"/>
+    <rect x="180" y="516" width="52" height="18" rx="9" fill="none" stroke="#22c55e" stroke-opacity="0.4"/>
+    <text x="206" y="528.5" fill="#86efac" font-size="10" font-weight="600" text-anchor="middle">Leaflet</text>
+    <rect x="240" y="516" width="56" height="18" rx="9" fill="#06100d"/>
+    <rect x="240" y="516" width="56" height="18" rx="9" fill="none" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="268" y="528.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">Zustand</text>
+    <line x1="40" y1="546" x2="386" y2="546" stroke="#21262d" stroke-width="1"/>
+    <text x="40" y="564" fill="#475569" font-size="10.5" class="mono">github.com/ZannBaeRyou/RailMap-Indonesia</text>
+
+    <!-- Project Card 4: SkyLuxe Liveboard -->
+    <rect x="420" y="428" width="356" height="148" rx="8" fill="#161b22"/>
+    <rect x="420" y="428" width="356" height="148" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="420" y="428" width="356" height="4" rx="2" fill="#f59e0b"/>
+    <rect x="436" y="446" width="8" height="8" rx="1" fill="#f59e0b" opacity="0.7"/>
+    <text x="452" y="455" fill="#fde68a" font-size="13" font-weight="700">SkyLuxe Liveboard</text>
+    <text x="436" y="473" fill="#8b949e" font-size="11.5">Real-time airport flight schedule liveboard and</text>
+    <text x="436" y="488" fill="#8b949e" font-size="11.5">booking interface powered by a hardware-</text>
+    <text x="436" y="503" fill="#8b949e" font-size="11.5">accelerated dual-layer parallax scroll engine.</text>
+    <!-- Tags -->
+    <rect x="436" y="516" width="46" height="18" rx="9" fill="#1a0e02"/>
+    <rect x="436" y="516" width="46" height="18" rx="9" fill="none" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="459" y="528.5" fill="#fde68a" font-size="10" font-weight="600" text-anchor="middle">HTML5</text>
+    <rect x="490" y="516" width="42" height="18" rx="9" fill="#030b1a"/>
+    <rect x="490" y="516" width="42" height="18" rx="9" fill="none" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="511" y="528.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">CSS3</text>
+    <rect x="540" y="516" width="46" height="18" rx="9" fill="#1a1202"/>
+    <rect x="540" y="516" width="46" height="18" rx="9" fill="none" stroke="#eab308" stroke-opacity="0.4"/>
+    <text x="563" y="528.5" fill="#fef08a" font-size="10" font-weight="600" text-anchor="middle">JS</text>
+    <rect x="594" y="516" width="56" height="18" rx="9" fill="#051a06"/>
+    <rect x="594" y="516" width="56" height="18" rx="9" fill="none" stroke="#22c55e" stroke-opacity="0.4"/>
+    <text x="622" y="528.5" fill="#86efac" font-size="10" font-weight="600" text-anchor="middle">Node.js</text>
+    <line x1="436" y1="546" x2="760" y2="546" stroke="#21262d" stroke-width="1"/>
+    <text x="436" y="564" fill="#475569" font-size="10.5" class="mono">github.com/ZannBaeRyou/Live-Board-...</text>
+
+    <!-- ───────────────────── SECTION 3 — SKILLS ─────────────────── -->
+    <line x1="24" y1="604" x2="776" y2="604" stroke="#21262d" stroke-width="1"/>
+    <circle cx="30" cy="604" r="4" fill="#38bdf8"/>
+    <text x="42" y="609" fill="#f0f6fc" font-size="15" font-weight="700">Skills &amp; Technologies</text>
+
+    <!-- Frontend & UI Row -->
+    <rect x="24" y="626" width="752" height="78" rx="8" fill="#161b22"/>
+    <rect x="24" y="626" width="752" height="78" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="24" y="626" width="4" height="78" rx="2" fill="#38bdf8"/>
+    <text x="40" y="646" fill="#7dd3fc" font-size="11.5" font-weight="700">FRONTEND &amp; UI</text>
+    <!-- Badge row -->
+    <!-- Next.js -->
+    <rect x="40" y="654" width="62" height="22" rx="5" fill="#0f172a"/>
+    <rect x="40" y="654" width="62" height="22" rx="5" fill="none" stroke="#334155" stroke-opacity="0.8"/>
+    <text x="71" y="669" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Next.js</text>
+    <!-- React -->
+    <rect x="110" y="654" width="52" height="22" rx="5" fill="#0284c7"/>
+    <text x="136" y="669" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">React</text>
+    <!-- TypeScript -->
+    <rect x="170" y="654" width="84" height="22" rx="5" fill="#3178c6"/>
+    <text x="212" y="669" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">TypeScript</text>
+    <!-- JavaScript -->
+    <rect x="262" y="654" width="84" height="22" rx="5" fill="#eab308"/>
+    <text x="304" y="669" fill="#0f172a" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">JavaScript</text>
+    <!-- Tailwind CSS -->
+    <rect x="354" y="654" width="96" height="22" rx="5" fill="#0ea5e9"/>
+    <text x="402" y="669" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Tailwind CSS</text>
+    <!-- shadcn/ui -->
+    <rect x="458" y="654" width="74" height="22" rx="5" fill="#18181b"/>
+    <rect x="458" y="654" width="74" height="22" rx="5" fill="none" stroke="#3f3f46" stroke-opacity="0.9"/>
+    <text x="495" y="669" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">shadcn/ui</text>
+    <!-- Leaflet -->
+    <rect x="540" y="654" width="58" height="22" rx="5" fill="#199900"/>
+    <text x="569" y="669" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Leaflet</text>
+    <!-- Zustand -->
+    <rect x="606" y="654" width="62" height="22" rx="5" fill="#1e1b4b"/>
+    <rect x="606" y="654" width="62" height="22" rx="5" fill="none" stroke="#6366f1" stroke-opacity="0.5"/>
+    <text x="637" y="669" fill="#a5b4fc" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Zustand</text>
+    <!-- TanStack Query -->
+    <rect x="676" y="654" width="88" height="22" rx="5" fill="#ff4154" fill-opacity="0.15"/>
+    <rect x="676" y="654" width="88" height="22" rx="5" fill="none" stroke="#ff4154" stroke-opacity="0.5"/>
+    <text x="720" y="669" fill="#fda4af" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">TanStack Q</text>
+    <!-- HTML5 / CSS3 -->
+    <text x="40" y="692" fill="#475569" font-size="10.5">Also: HTML5 · CSS3 · REST APIs · JSON · Responsive Design</text>
+
+    <!-- Backend & Data Row -->
+    <rect x="24" y="718" width="752" height="68" rx="8" fill="#161b22"/>
+    <rect x="24" y="718" width="752" height="68" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="24" y="718" width="4" height="68" rx="2" fill="#f59e0b"/>
+    <text x="40" y="738" fill="#fde68a" font-size="11.5" font-weight="700">BACKEND &amp; DATA</text>
+    <!-- Node.js -->
+    <rect x="40" y="746" width="62" height="22" rx="5" fill="#339933"/>
+    <text x="71" y="761" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Node.js</text>
+    <!-- Express.js -->
+    <rect x="110" y="746" width="78" height="22" rx="5" fill="#1f2937"/>
+    <rect x="110" y="746" width="78" height="22" rx="5" fill="none" stroke="#374151"/>
+    <text x="149" y="761" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Express.js</text>
+    <!-- Prisma -->
+    <rect x="196" y="746" width="58" height="22" rx="5" fill="#2d3748"/>
+    <text x="225" y="761" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Prisma</text>
+    <!-- Supabase -->
+    <rect x="262" y="746" width="70" height="22" rx="5" fill="#10b981"/>
+    <text x="297" y="761" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Supabase</text>
+    <!-- PostgreSQL -->
+    <rect x="340" y="746" width="84" height="22" rx="5" fill="#336791"/>
+    <text x="382" y="761" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">PostgreSQL</text>
+    <!-- JWT -->
+    <rect x="432" y="746" width="44" height="22" rx="5" fill="#000000" fill-opacity="0.7"/>
+    <rect x="432" y="746" width="44" height="22" rx="5" fill="none" stroke="#6366f1" stroke-opacity="0.5"/>
+    <text x="454" y="761" fill="#c4b5fd" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">JWT</text>
+    <!-- bcrypt -->
+    <rect x="484" y="746" width="58" height="22" rx="5" fill="#0f172a"/>
+    <rect x="484" y="746" width="58" height="22" rx="5" fill="none" stroke="#475569"/>
+    <text x="513" y="761" fill="#94a3b8" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">bcryptjs</text>
+
+    <!-- Tools & Workflow Row -->
+    <rect x="24" y="800" width="752" height="68" rx="8" fill="#161b22"/>
+    <rect x="24" y="800" width="752" height="68" rx="8" fill="none" stroke="#30363d"/>
+    <rect x="24" y="800" width="4" height="68" rx="2" fill="#dc2626"/>
+    <text x="40" y="820" fill="#fca5a5" font-size="11.5" font-weight="700">TOOLS &amp; WORKFLOW</text>
+    <!-- Git -->
+    <rect x="40" y="828" width="38" height="22" rx="5" fill="#dc2626"/>
+    <text x="59" y="843" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Git</text>
+    <!-- GitHub -->
+    <rect x="86" y="828" width="62" height="22" rx="5" fill="#181717"/>
+    <rect x="86" y="828" width="62" height="22" rx="5" fill="none" stroke="#374151"/>
+    <text x="117" y="843" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">GitHub</text>
+    <!-- Vercel -->
+    <rect x="156" y="828" width="58" height="22" rx="5" fill="#000000"/>
+    <rect x="156" y="828" width="58" height="22" rx="5" fill="none" stroke="#374151"/>
+    <text x="185" y="843" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Vercel</text>
+    <!-- Vite -->
+    <rect x="222" y="828" width="44" height="22" rx="5" fill="#646cff"/>
+    <text x="244" y="843" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Vite</text>
+    <!-- VS Code -->
+    <rect x="274" y="828" width="68" height="22" rx="5" fill="#007acc"/>
+    <text x="308" y="843" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">VS Code</text>
+    <!-- Figma -->
+    <rect x="350" y="828" width="54" height="22" rx="5" fill="#f24e1e" fill-opacity="0.2"/>
+    <rect x="350" y="828" width="54" height="22" rx="5" fill="none" stroke="#f24e1e" stroke-opacity="0.5"/>
+    <text x="377" y="843" fill="#fdba74" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Figma</text>
+    <!-- Postman -->
+    <rect x="412" y="828" width="68" height="22" rx="5" fill="#ff6c37" fill-opacity="0.15"/>
+    <rect x="412" y="828" width="68" height="22" rx="5" fill="none" stroke="#ff6c37" stroke-opacity="0.5"/>
+    <text x="446" y="843" fill="#fdba74" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">Postman</text>
+    <!-- Concurrently -->
+    <rect x="488" y="828" width="90" height="22" rx="5" fill="#0f1a0a"/>
+    <rect x="488" y="828" width="90" height="22" rx="5" fill="none" stroke="#22c55e" stroke-opacity="0.3"/>
+    <text x="533" y="843" fill="#86efac" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">npm scripts</text>
+
+    <!-- ─────────────────────── BOTTOM BORDER ───────────────────────── -->
+    <rect x="0" y="917" width="800" height="3" fill="url(#topBorder)"/>
+
+  </g>
+
+  <!-- Outer subtle border -->
+  <rect x="0.5" y="0.5" width="799" height="919" rx="13.5" fill="none" stroke="#30363d" stroke-opacity="0.5"/>
+</svg>

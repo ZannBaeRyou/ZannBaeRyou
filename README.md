@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Fauzan Ayub – Full-Stack Web Developer, monochrome sumi-e mountain banner" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Fauzan Ayub – Full-Stack Web Developer, Kyoto Matcha &amp; Kintsugi banner" width="100%" />
 
 <br />
 

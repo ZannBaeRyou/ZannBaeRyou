@@ -1,57 +1,66 @@
-<svg width="100%" viewBox="0 0 800 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fauzan Ayub – Full-Stack Web Developer, monochrome sumi-e mountain banner">
+<svg width="100%" viewBox="0 0 800 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fauzan Ayub – Full-Stack Web Developer, Kyoto Matcha &amp; Kintsugi banner">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0a0a0a"/>
-      <stop offset="100%" stop-color="#181818"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1310"/>
+      <stop offset="100%" stop-color="#1a241d"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#e8c766" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.22"/>
     </linearGradient>
     <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#d4d4d4" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#d4d4d4" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#d4d4d4" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#8cb37a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8cb37a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8cb37a" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="clip"><rect width="800" height="260" rx="14"/></clipPath>
   </defs>
   <style>
     .jp { font-family: 'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP','Noto Serif JP',serif; }
     .sans { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
-    .drift1 { animation: d1 26s ease-in-out infinite alternate; }
-    .drift2 { animation: d2 34s ease-in-out infinite alternate; }
-    @keyframes d1 { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
-    @keyframes d2 { from { transform: translateX(50px); } to { transform: translateX(-50px); } }
+    .drift { animation: d1 28s ease-in-out infinite alternate; }
+    .glow { animation: g1 6s ease-in-out infinite alternate; }
+    @keyframes d1 { from { transform: translateX(-50px); } to { transform: translateX(50px); } }
+    @keyframes g1 { from { opacity: 0.65; } to { opacity: 1; } }
   </style>
   <g clip-path="url(#clip)">
     <rect width="800" height="260" fill="url(#sky)"/>
-    <!-- moon -->
-    <circle cx="610" cy="84" r="36" fill="#ececec" opacity="0.92"/>
-    <circle cx="610" cy="84" r="52" fill="none" stroke="#ececec" stroke-opacity="0.08" stroke-width="10"/>
-    <!-- far mountains -->
-    <path d="M0 260 L0 170 L110 128 L200 172 L330 96 L440 166 L540 126 L660 172 L770 118 L800 140 L800 260Z" fill="#262626"/>
-    <!-- snow cap -->
-    <path d="M330 96 L296 130 L316 124 L330 138 L346 122 L366 130Z" fill="#cfcfcf" opacity="0.7"/>
-    <g class="drift1"><rect x="-100" y="150" width="1000" height="26" fill="url(#mist)"/></g>
-    <!-- mid mountains -->
-    <path d="M0 260 L0 196 L150 160 L270 200 L410 146 L560 200 L700 160 L800 192 L800 260Z" fill="#181818"/>
-    <g class="drift2"><rect x="-100" y="186" width="1000" height="24" fill="url(#mist)"/></g>
-    <!-- near hills + torii silhouette -->
-    <path d="M0 260 L0 226 L220 212 L440 232 L640 214 L800 228 L800 260Z" fill="#0d0d0d"/>
-    <g fill="#0d0d0d" stroke="#0d0d0d">
-      <rect x="690" y="186" width="5" height="44"/>
-      <rect x="728" y="186" width="5" height="44"/>
-      <rect x="680" y="180" width="62" height="5"/>
-      <rect x="686" y="190" width="50" height="3"/>
+    <!-- Bamboo silhouettes -->
+    <g stroke="#2a3d2e" stroke-width="6" opacity="0.65">
+      <line x1="650" y1="0" x2="642" y2="260"/>
+      <line x1="686" y1="0" x2="692" y2="260"/>
+      <line x1="720" y1="15" x2="714" y2="260"/>
     </g>
-    <!-- text -->
-    <text x="36" y="58" class="jp" font-size="13" fill="#8a8a8a" letter-spacing="5">ウェブ開発者</text>
-    <text x="36" y="108" class="jp" font-size="46" font-weight="700" fill="#f2f2f2">Fauzan Ayub</text>
-    <text x="36" y="136" class="sans" font-size="14" fill="#9a9a9a" letter-spacing="1">Full-Stack Web Developer</text>
-    <line x1="36" y1="154" x2="132" y2="154" stroke="#555" stroke-width="1"/>
-    <text x="36" y="176" class="sans" font-size="12" fill="#6f6f6f" font-style="italic">Crafting calm, reliable web experiences.</text>
-    <!-- vertical tagline -->
-    <text x="764" y="34" class="jp" font-size="14" fill="#bdbdbd" letter-spacing="6" writing-mode="vertical-rl">静かに、確かに。</text>
-    <!-- hanko -->
+    <g fill="#5b7c54" opacity="0.45">
+      <ellipse cx="630" cy="72" rx="18" ry="4" transform="rotate(-24 630 72)"/>
+      <ellipse cx="662" cy="98" rx="20" ry="4" transform="rotate(18 662 98)"/>
+      <ellipse cx="705" cy="62" rx="18" ry="4" transform="rotate(-15 705 62)"/>
+      <ellipse cx="672" cy="142" rx="16" ry="3.5" transform="rotate(-28 672 142)"/>
+    </g>
+    <!-- Matcha enso circle -->
+    <circle cx="560" cy="124" r="64" fill="none" stroke="#8cb37a" stroke-width="7" stroke-linecap="round" stroke-dasharray="350 60" opacity="0.34"/>
+    <!-- Subtle mist -->
+    <g class="drift"><rect x="-100" y="168" width="1000" height="26" fill="url(#mist)"/></g>
+    <!-- Kintsugi gold seam -->
+    <g class="glow">
+      <path d="M0 206 L160 192 L270 202 L420 176 L535 194 L670 168 L800 184" fill="none" stroke="url(#goldLine)" stroke-width="2"/>
+      <path d="M420 176 L456 144 L496 150" fill="none" stroke="#d4af37" stroke-width="1.2" opacity="0.6"/>
+    </g>
+    <!-- Rolling Kyoto hills -->
+    <path d="M0 260 L0 220 Q180 192 360 218 T700 198 L800 212 L800 260 Z" fill="#101411"/>
+    <!-- Typography -->
+    <text x="36" y="58" class="jp" font-size="13" fill="#8cb37a" letter-spacing="5">ウェブ開発者 · 金継ぎ</text>
+    <text x="36" y="108" class="jp" font-size="46" font-weight="700" fill="#f2f6f0">Fauzan Ayub</text>
+    <text x="36" y="136" class="sans" font-size="14" fill="#b7c6b5" letter-spacing="1">Full-Stack Web Developer</text>
+    <line x1="36" y1="154" x2="140" y2="154" stroke="#d4af37" stroke-width="1.8"/>
+    <text x="36" y="176" class="sans" font-size="12" fill="#879989" font-style="italic">Crafting calm, reliable web experiences.</text>
+    <!-- Vertical tagline -->
+    <text x="764" y="34" class="jp" font-size="14" fill="#d4af37" letter-spacing="6" writing-mode="vertical-rl">静かに、確かに。</text>
+    <!-- Hanko -->
     <g transform="translate(36 200)">
-      <rect width="30" height="30" rx="3" fill="none" stroke="#a8a8a8" stroke-width="2"/>
-      <text x="15" y="23" class="jp" font-size="20" font-weight="700" fill="#a8a8a8" text-anchor="middle">蔵</text>
+      <rect width="30" height="30" rx="3" fill="none" stroke="#d4af37" stroke-width="1.8"/>
+      <text x="15" y="23" class="jp" font-size="20" font-weight="700" fill="#d4af37" text-anchor="middle">蔵</text>
     </g>
   </g>
 </svg>

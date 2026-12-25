@@ -1,11 +1,11 @@
-<svg width="100%" viewBox="0 0 800 826" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fauzan Ayub – Overview, Projects and Skills">
+<svg width="100%" viewBox="0 0 800 842" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fauzan Ayub – Overview, Projects and Skills">
   <defs>
     <linearGradient id="topBorder" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#f2f2f2"/>
       <stop offset="60%" stop-color="#6f6f6f"/>
       <stop offset="100%" stop-color="#6f6f6f" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="outerClip"><rect width="800" height="826" rx="14"/></clipPath>
+    <clipPath id="outerClip"><rect width="800" height="842" rx="14"/></clipPath>
   </defs>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
@@ -13,7 +13,7 @@
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
   </style>
   <g clip-path="url(#outerClip)">
-    <rect width="800" height="826" fill="#0d0d0d"/>
+    <rect width="800" height="842" fill="#0d0d0d"/>
     <rect width="800" height="2" fill="url(#topBorder)"/>
     <rect x="24" y="22" width="265" height="30" rx="4" fill="#141414" stroke="#3a3a3a"/>
     <rect x="36" y="31" width="12" height="12" fill="none" stroke="#bdbdbd" stroke-width="1.5"/>
@@ -41,115 +41,138 @@
     <rect x="514" y="130" width="5" height="5" fill="#8a8a8a"/>
     <text x="528" y="138" class="sans" font-size="12" fill="#b0b0b0">Full-Stack Next.js &amp; React Apps</text>
     <rect x="514" y="150" width="5" height="5" fill="#8a8a8a"/>
-    <text x="528" y="158" class="sans" font-size="12" fill="#b0b0b0">POS, CRM &amp; Payment Gateways</text>
+    <text x="528" y="158" class="sans" font-size="12" fill="#b0b0b0">E-Commerce, POS, CRM &amp; Payments</text>
     <rect x="514" y="170" width="5" height="5" fill="#8a8a8a"/>
-    <text x="528" y="178" class="sans" font-size="12" fill="#b0b0b0">Real-time UI &amp; Live Dashboards</text>
+    <text x="528" y="178" class="sans" font-size="12" fill="#b0b0b0">Real-time UI &amp; Motion Systems</text>
     <rect x="514" y="190" width="5" height="5" fill="#8a8a8a"/>
     <text x="528" y="198" class="sans" font-size="12" fill="#b0b0b0">DB Architecture &amp; API Security</text>
     <line x1="24" y1="244" x2="776" y2="244" stroke="#262626"/>
     <rect x="24" y="241" width="6" height="6" fill="#8a8a8a"/>
     <text x="40" y="249" class="sans" font-size="15" font-weight="700" fill="#f2f2f2">Selected Projects</text>
     <text x="776" y="249" class="jp" font-size="13" fill="#6f6f6f" text-anchor="end" letter-spacing="3">作品</text>
-    <rect x="24" y="262" width="378" height="148" rx="6" fill="#141414" stroke="#2a2a2a"/>
+    <rect x="24" y="262" width="367" height="148" rx="6" fill="#141414" stroke="#2a2a2a"/>
     <rect x="24" y="262" width="3" height="148" fill="#6f6f6f"/>
-    <text x="42" y="288" class="sans" font-size="14" font-weight="700" fill="#f2f2f2">SahabatToko CRM</text>
-    <text x="42" y="308" class="sans" font-size="11.5" fill="#9a9a9a">Full-stack retail CRM &amp; POS for UMKM featuring</text>
-    <text x="42" y="323" class="sans" font-size="11.5" fill="#9a9a9a">HMAC-SHA256 dynamic QRIS, WhatsApp campaigns</text>
-    <text x="42" y="338" class="sans" font-size="11.5" fill="#9a9a9a">and RFM customer segmentation analytics.</text>
-    <rect x="42" y="357" width="66" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="75" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">React 18</text>
-    <rect x="116" y="357" width="78" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="155" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Express.js</text>
-    <rect x="202" y="357" width="66" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="235" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Supabase</text>
-    <rect x="276" y="357" width="66" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="309" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Tailwind</text>
-    <line x1="42" y1="384" x2="384" y2="384" stroke="#262626"/>
-    <text x="42" y="401" class="mono" font-size="10.5" fill="#6f6f6f">github.com/ZannBaeRyou/CRM-Toko-Berkah-Mart</text>
-    <rect x="420" y="262" width="356" height="148" rx="6" fill="#141414" stroke="#2a2a2a"/>
-    <rect x="420" y="262" width="3" height="148" fill="#6f6f6f"/>
-    <text x="438" y="288" class="sans" font-size="14" font-weight="700" fill="#f2f2f2">P.O.SAKU</text>
-    <text x="438" y="308" class="sans" font-size="11.5" fill="#9a9a9a">Tablet-first F&amp;B Smart POS with live table</text>
-    <text x="438" y="323" class="sans" font-size="11.5" fill="#9a9a9a">occupancy mapping, open-bill orders, and</text>
-    <text x="438" y="338" class="sans" font-size="11.5" fill="#9a9a9a">58mm/80mm thermal receipt printing.</text>
-    <rect x="438" y="357" width="78" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="477" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Next.js 14</text>
-    <rect x="524" y="357" width="78" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="563" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">TypeScript</text>
-    <rect x="610" y="357" width="54" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="637" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Prisma</text>
-    <line x1="438" y1="384" x2="758" y2="384" stroke="#262626"/>
-    <text x="438" y="401" class="mono" font-size="10.5" fill="#6f6f6f">github.com/ZannBaeRyou/-P.O.SAKU</text>
-    <rect x="24" y="426" width="752" height="132" rx="6" fill="#141414" stroke="#2a2a2a"/>
-    <rect x="24" y="426" width="3" height="132" fill="#6f6f6f"/>
-    <text x="42" y="452" class="sans" font-size="14" font-weight="700" fill="#f2f2f2">SkyLuxe Liveboard</text>
-    <text x="42" y="472" class="sans" font-size="11.5" fill="#9a9a9a">Real-time airport flight schedule liveboard and booking interface powered by a hardware-accelerated</text>
-    <text x="42" y="487" class="sans" font-size="11.5" fill="#9a9a9a">dual-layer parallax scroll engine.</text>
-    <rect x="42" y="506" width="48" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="66" y="518.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">HTML5</text>
-    <rect x="98" y="506" width="42" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="119" y="518.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">CSS3</text>
-    <rect x="148" y="506" width="30" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="163" y="518.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">JS</text>
-    <rect x="186" y="506" width="60" height="18" rx="2" fill="none" stroke="#444"/>
-    <text x="216" y="518.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Node.js</text>
-    <line x1="42" y1="532" x2="758" y2="532" stroke="#262626"/>
-    <text x="42" y="549" class="mono" font-size="10.5" fill="#6f6f6f">github.com/ZannBaeRyou/Live-Board-In-Airport-Soekarno-Hatta</text>
-    <line x1="24" y1="586" x2="776" y2="586" stroke="#262626"/>
-    <rect x="24" y="583" width="6" height="6" fill="#8a8a8a"/>
-    <text x="40" y="591" class="sans" font-size="15" font-weight="700" fill="#f2f2f2">Skills &amp; Technologies</text>
-    <text x="776" y="591" class="jp" font-size="13" fill="#6f6f6f" text-anchor="end" letter-spacing="3">技術</text>
-    <text x="24" y="616" class="sans" font-size="11" font-weight="700" fill="#8a8a8a" letter-spacing="1.5">FRONTEND &amp; UI</text>
-    <rect x="24" y="626" width="63" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="55.5" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Next.js</text>
-    <rect x="95" y="626" width="51" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="120.5" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">React</text>
-    <rect x="154" y="626" width="82" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="195" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">TypeScript</text>
-    <rect x="244" y="626" width="82" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="285" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">JavaScript</text>
-    <rect x="334" y="626" width="94" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="381" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Tailwind CSS</text>
-    <rect x="436" y="626" width="76" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="474" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">shadcn/ui</text>
-    <rect x="520" y="626" width="63" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="551.5" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Leaflet</text>
-    <rect x="591" y="626" width="63" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="622.5" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Zustand</text>
-    <rect x="662" y="626" width="107" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="715.5" y="641" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">TanStack Query</text>
-    <text x="24" y="666" class="sans" font-size="11" fill="#6f6f6f" font-style="italic">Also: HTML5 · CSS3 · REST APIs · JSON · Responsive Design</text>
-    <text x="24" y="702" class="sans" font-size="11" font-weight="700" fill="#8a8a8a" letter-spacing="1.5">BACKEND &amp; DATA</text>
-    <rect x="24" y="712" width="63" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="55.5" y="727" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Node.js</text>
-    <rect x="95" y="712" width="82" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="136" y="727" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Express.js</text>
-    <rect x="185" y="712" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="213.5" y="727" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Prisma</text>
-    <rect x="250" y="712" width="70" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="285" y="727" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Supabase</text>
-    <rect x="328" y="712" width="82" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="369" y="727" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">PostgreSQL</text>
-    <rect x="418" y="712" width="39" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="437.5" y="727" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">JWT</text>
-    <rect x="465" y="712" width="70" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="500" y="727" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">bcryptjs</text>
-    <text x="24" y="766" class="sans" font-size="11" font-weight="700" fill="#8a8a8a" letter-spacing="1.5">TOOLS &amp; WORKFLOW</text>
-    <rect x="24" y="776" width="39" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="43.5" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Git</text>
-    <rect x="71" y="776" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="99.5" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">GitHub</text>
-    <rect x="136" y="776" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="164.5" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Vercel</text>
-    <rect x="201" y="776" width="45" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="223.5" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Vite</text>
-    <rect x="254" y="776" width="63" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="285.5" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">VS Code</text>
-    <rect x="325" y="776" width="51" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="350.5" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Figma</text>
-    <rect x="384" y="776" width="63" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="415.5" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Postman</text>
-    <rect x="455" y="776" width="88" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
-    <text x="499" y="791" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">npm scripts</text>
+    <text x="42" y="288" class="sans" font-size="14" font-weight="700" fill="#f2f2f2">FZN Store</text>
+    <rect x="196" y="274" width="179" height="18" rx="2" fill="#e6e6e6"/>
+    <text x="285.5" y="286.5" class="sans" font-size="9.5" font-weight="700" fill="#0d0d0d" text-anchor="middle">Live · fzn-store.vercel.app</text>
+    <text x="42" y="308" class="sans" font-size="11.5" fill="#9a9a9a">Editorial gaming hardware e-commerce with</text>
+    <text x="42" y="323" class="sans" font-size="11.5" fill="#9a9a9a">Supabase RLS, OAuth/OTP auth, GSAP + Lenis</text>
+    <text x="42" y="338" class="sans" font-size="11.5" fill="#9a9a9a">motion, and HMAC-signed checkout adapter.</text>
+    <rect x="42" y="357" width="78" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="81" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Next.js 16</text>
+    <rect x="128" y="357" width="78" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="167" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">TypeScript</text>
+    <rect x="214" y="357" width="66" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="247" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Supabase</text>
+    <rect x="288" y="357" width="42" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="309" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">GSAP</text>
+    <line x1="42" y1="384" x2="373" y2="384" stroke="#262626"/>
+    <text x="42" y="401" class="mono" font-size="10" fill="#6f6f6f">ZannBaeRyou/Online-Store</text>
+    <rect x="409" y="262" width="367" height="148" rx="6" fill="#141414" stroke="#2a2a2a"/>
+    <rect x="409" y="262" width="3" height="148" fill="#6f6f6f"/>
+    <text x="427" y="288" class="sans" font-size="14" font-weight="700" fill="#f2f2f2">SahabatToko CRM</text>
+    <text x="427" y="308" class="sans" font-size="11.5" fill="#9a9a9a">Full-stack retail CRM &amp; POS for UMKM featuring</text>
+    <text x="427" y="323" class="sans" font-size="11.5" fill="#9a9a9a">HMAC-SHA256 dynamic QRIS, WhatsApp campaigns</text>
+    <text x="427" y="338" class="sans" font-size="11.5" fill="#9a9a9a">and RFM customer segmentation analytics.</text>
+    <rect x="427" y="357" width="66" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="460" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">React 18</text>
+    <rect x="501" y="357" width="78" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="540" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Express.js</text>
+    <rect x="587" y="357" width="66" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="620" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Supabase</text>
+    <rect x="661" y="357" width="66" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="694" y="369.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Tailwind</text>
+    <line x1="427" y1="384" x2="758" y2="384" stroke="#262626"/>
+    <text x="427" y="401" class="mono" font-size="10" fill="#6f6f6f">ZannBaeRyou/CRM-Toko-Berkah-Mart</text>
+    <rect x="24" y="426" width="367" height="148" rx="6" fill="#141414" stroke="#2a2a2a"/>
+    <rect x="24" y="426" width="3" height="148" fill="#6f6f6f"/>
+    <text x="42" y="452" class="sans" font-size="14" font-weight="700" fill="#f2f2f2">P.O.SAKU</text>
+    <text x="42" y="472" class="sans" font-size="11.5" fill="#9a9a9a">Tablet-first F&amp;B Smart POS with live table</text>
+    <text x="42" y="487" class="sans" font-size="11.5" fill="#9a9a9a">occupancy mapping, open-bill orders, and</text>
+    <text x="42" y="502" class="sans" font-size="11.5" fill="#9a9a9a">58mm/80mm thermal receipt printing.</text>
+    <rect x="42" y="521" width="78" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="81" y="533.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Next.js 14</text>
+    <rect x="128" y="521" width="78" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="167" y="533.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">TypeScript</text>
+    <rect x="214" y="521" width="54" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="241" y="533.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Prisma</text>
+    <line x1="42" y1="548" x2="373" y2="548" stroke="#262626"/>
+    <text x="42" y="565" class="mono" font-size="10" fill="#6f6f6f">ZannBaeRyou/-P.O.SAKU</text>
+    <rect x="409" y="426" width="367" height="148" rx="6" fill="#141414" stroke="#2a2a2a"/>
+    <rect x="409" y="426" width="3" height="148" fill="#6f6f6f"/>
+    <text x="427" y="452" class="sans" font-size="14" font-weight="700" fill="#f2f2f2">SkyLuxe Liveboard</text>
+    <text x="427" y="472" class="sans" font-size="11.5" fill="#9a9a9a">Real-time airport flight schedule liveboard</text>
+    <text x="427" y="487" class="sans" font-size="11.5" fill="#9a9a9a">and booking interface powered by dual-layer</text>
+    <text x="427" y="502" class="sans" font-size="11.5" fill="#9a9a9a">hardware-accelerated parallax scrolling.</text>
+    <rect x="427" y="521" width="48" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="451" y="533.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">HTML5</text>
+    <rect x="483" y="521" width="42" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="504" y="533.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">CSS3</text>
+    <rect x="533" y="521" width="30" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="548" y="533.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">JS</text>
+    <rect x="571" y="521" width="60" height="18" rx="2" fill="none" stroke="#444"/>
+    <text x="601" y="533.5" class="sans" font-size="10" fill="#bdbdbd" text-anchor="middle">Node.js</text>
+    <line x1="427" y1="548" x2="758" y2="548" stroke="#262626"/>
+    <text x="427" y="565" class="mono" font-size="10" fill="#6f6f6f">ZannBaeRyou/Live-Board-In-Airport-Soekarno-Hatta</text>
+    <line x1="24" y1="602" x2="776" y2="602" stroke="#262626"/>
+    <rect x="24" y="599" width="6" height="6" fill="#8a8a8a"/>
+    <text x="40" y="607" class="sans" font-size="15" font-weight="700" fill="#f2f2f2">Skills &amp; Technologies</text>
+    <text x="776" y="607" class="jp" font-size="13" fill="#6f6f6f" text-anchor="end" letter-spacing="3">技術</text>
+    <text x="24" y="632" class="sans" font-size="11" font-weight="700" fill="#8a8a8a" letter-spacing="1.5">FRONTEND &amp; UI</text>
+    <rect x="24" y="642" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="52.5" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Next.js</text>
+    <rect x="88" y="642" width="45" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="110.5" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">React</text>
+    <rect x="140" y="642" width="74" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="177" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">TypeScript</text>
+    <rect x="221" y="642" width="74" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="258" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">JavaScript</text>
+    <rect x="302" y="642" width="86" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="345" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Tailwind CSS</text>
+    <rect x="395" y="642" width="68" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="429" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">shadcn/ui</text>
+    <rect x="470" y="642" width="39" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="489.5" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">GSAP</text>
+    <rect x="516" y="642" width="45" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="538.5" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Lenis</text>
+    <rect x="568" y="642" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="596.5" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Zustand</text>
+    <rect x="632" y="642" width="97" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="680.5" y="657" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">TanStack Query</text>
+    <text x="24" y="682" class="sans" font-size="11" fill="#6f6f6f" font-style="italic">Also: HTML5 · CSS3 · REST APIs · JSON · Responsive Design</text>
+    <text x="24" y="718" class="sans" font-size="11" font-weight="700" fill="#8a8a8a" letter-spacing="1.5">BACKEND &amp; DATA</text>
+    <rect x="24" y="728" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="52.5" y="743" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Node.js</text>
+    <rect x="88" y="728" width="74" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="125" y="743" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Express.js</text>
+    <rect x="169" y="728" width="51" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="194.5" y="743" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Prisma</text>
+    <rect x="227" y="728" width="62" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="258" y="743" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Supabase</text>
+    <rect x="296" y="728" width="74" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="333" y="743" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">PostgreSQL</text>
+    <rect x="377" y="728" width="33" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="393.5" y="743" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">JWT</text>
+    <rect x="417" y="728" width="62" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="448" y="743" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">bcryptjs</text>
+    <text x="24" y="782" class="sans" font-size="11" font-weight="700" fill="#8a8a8a" letter-spacing="1.5">TOOLS &amp; WORKFLOW</text>
+    <rect x="24" y="792" width="33" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="40.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Git</text>
+    <rect x="64" y="792" width="51" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="89.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">GitHub</text>
+    <rect x="122" y="792" width="51" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="147.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Vercel</text>
+    <rect x="180" y="792" width="51" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="205.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Vitest</text>
+    <rect x="238" y="792" width="39" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="257.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Vite</text>
+    <rect x="284" y="792" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="312.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">VS Code</text>
+    <rect x="348" y="792" width="45" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="370.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Figma</text>
+    <rect x="400" y="792" width="57" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="428.5" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">Postman</text>
+    <rect x="464" y="792" width="80" height="22" rx="2" fill="#141414" stroke="#3a3a3a"/>
+    <text x="504" y="807" class="sans" font-size="10.5" fill="#bdbdbd" text-anchor="middle">npm scripts</text>
   </g>
 </svg>
